@@ -120,7 +120,8 @@ Route = /profile => profile page
 - pm2 delete npm
   : to delete npm
 
-- pm2 start npm --name "vybeBackend" --start
+- pm2 start npm --name "vybeBackend" -- start
+
   : this will give the custom name "vybeBackend" to your process
 
 ## Connect FrontEnd and Backend
@@ -157,3 +158,12 @@ proxy_pass http://localhost:3000/;
   sudo systemctl restart nginx
 
 - Modify the BASE_URL in frontend project to "/api"
+
+# Setting up custom Domain name
+
+- purchased domain name from godaddy
+- sign up on cloudflare & add a new domain name
+- change the nameservers on godaddy and point it to cloudflare
+- wait for sometime till your nameservers are updated
+- DNS record - A and CNAME
+- Enable SSL for website (flexible right now), in the edge certifate, turn on Always USe Https
