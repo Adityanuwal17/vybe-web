@@ -167,3 +167,23 @@ proxy_pass http://localhost:3000/;
 - wait for sometime till your nameservers are updated
 - DNS record - A and CNAME
 - Enable SSL for website (flexible right now), in the edge certifate, turn on Always USe Https
+
+# Real Time Chat using WebSockey (Socket.io)
+
+- Build the UI for a chat window on /chat/:targetUserId
+- Setup socket.io in backend
+- npm i socket.io
+- npm i socket.io-client for frontend
+- initialize the chat
+- createSocketConnection
+- Listen to events
+
+-n auth in web sockets
+
+- if I'm not friend, then i should not be able to send message
+
+TODO:
+
+- features: show Green Symbol when online -- (last seen 2 hours ago)
+- limit messages when fetching chat messages api call (helps whent the chat grows!)
+- build pagination

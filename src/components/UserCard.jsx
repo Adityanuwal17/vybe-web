@@ -5,7 +5,6 @@ import { removeUserFromFeed } from "../utils/feedSlice";
 
 const UserCard = ({ user, profileEdit }) => {
   if (!user) return;
-  console.log(profileEdit);
   const { _id, firstName, lastName, photoUrl, age, gender, about } = user;
   const dispatch = useDispatch();
   const handleSendRequest = async (status, userId) => {
